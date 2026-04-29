@@ -1,0 +1,8 @@
+flask==3.0.0
+opencv-python==4.10.0.84
+# Pin NumPy to <2 to avoid ABI mismatch with Torch builds compiled against 1.x
+numpy==1.26.4
+Pillow==10.4.0
+ultralytics>=8.0.0
+torch>=2.1.0
+torchvision>=0.16.0
